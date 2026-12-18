@@ -1,0 +1,4 @@
+interface:
+  display_name: "Note Reviewer"
+  short_description: "检查这些笔记中的断链、同名歧义和疑似重复内容，只给建议。"
+  default_prompt: "使用 $note-reviewer 检查这些笔记中的断链、同名歧义和疑似重复内容，只给建议。"

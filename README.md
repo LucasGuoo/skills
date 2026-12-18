@@ -1,24 +1,30 @@
 **中文** · [English](README.en.md)
 
-# Lucas 的工具箱
+# Lucas Skills
 
-写代码时，有两件事我经常要做。换一个会话，交代清楚手上的工作。准备提交，看看自己有没有漏掉什么。
+写代码、整理表格、做笔记时，有些事情总要反复交代。我把这些做法写成了可以单独使用的 Skills。
 
-我把这两件事分别写成了一个 Skill。可以单独用，也可以拿同一份改动试试它们各自会做什么。
+### 开发
 
-| 想做什么 | 选哪个 | 可以这样说 |
-| --- | --- | --- |
-| 让下个会话接着做 | [project-handoff](skills/project-handoff/SKILL.md) | 帮我交接当前改动，写清楚还有哪个测试没过。 |
-| 提交前找回归 | [change-review](skills/change-review/SKILL.md) | 看看这次改动会影响哪些旧用法，给我一个能复现的例子。 |
+- [project-handoff](skills/project-handoff/SKILL.md) — 换个会话继续工作，留下验证结果和下一步。
+- [change-review](skills/change-review/SKILL.md) — 提交之前，用一个具体例子检查改动会不会影响旧用法。
 
-## 试一试
+### 自动化
 
-[同一个改动，两种用法](examples/README.md) · 一个默认值让「免费」变成了「原价」。用 Python 就能复现。
+- [dingtalk-python-node](skills/dingtalk-python-node/SKILL.md) — 把钉钉自动化流的输入映射成下游需要的格式。
+- [dingtalk-aitable-fields-excel](skills/dingtalk-aitable-fields-excel/SKILL.md) — 把字段、公式、关联和视图整理成 Excel。
 
-## 使用
+### 学习与知识管理
 
-下载本仓库，将需要的整个子目录复制到你的工具读取 Skills 的位置。例如使用 Codex 时，可以把 `skills/project-handoff` 放到 `~/.codex/skills/project-handoff`。若已存在同名目录，先比较内容，避免覆盖自己的版本。
+- [knowledge-indexer](skills/knowledge-indexer/SKILL.md) — 按主题给 Markdown 笔记建一份可以点开的索引。
+- [note-reviewer](skills/note-reviewer/SKILL.md) — 找出笔记里的断链、同名歧义和孤立页面。
 
-在新会话里输入 `$project-handoff` 或 `$change-review`，再写你的要求。两个 Skill 都只包含说明和界面配置，无需安装脚本。它们也可以直接作为提示词阅读。
+### 先试一个
 
-[MIT 许可证](LICENSE)
+把 `skills/` 下需要的整个子目录复制到工具读取 Skills 的位置。以 Codex 为例，复制后应有 `~/.codex/skills/change-review/SKILL.md`。已有同名版本时先比较内容。用新会话打开本仓库，试着问：
+
+> $change-review 比较 examples/price.py 里的 before 和 after。指定价为 0 代表免费，哪种写法会算错？
+
+[查看示例](examples/README.md) · [其他用法](docs/try.md) · [维护说明](CONTRIBUTING.md) · [MIT](LICENSE)
+
+Excel 脚本用到 Python 3.10+ 和 openpyxl，可在虚拟环境中运行 `python -m pip install -r requirements.txt`。示例均可离线试用。

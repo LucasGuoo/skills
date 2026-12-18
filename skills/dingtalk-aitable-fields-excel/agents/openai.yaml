@@ -1,0 +1,4 @@
+interface:
+  display_name: "DingTalk Field Catalog"
+  short_description: "把钉钉表结构整理成 Excel，保留公式和关联关系。"
+  default_prompt: "使用 $dingtalk-aitable-fields-excel 把钉钉表结构整理成 Excel，保留公式和关联关系。"

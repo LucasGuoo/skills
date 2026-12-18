@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Indexer"
+  short_description: "按主题整理这批 Markdown 笔记，先给我一份带链接的索引。"
+  default_prompt: "使用 $knowledge-indexer 按主题整理这批 Markdown 笔记，先给我一份带链接的索引。"

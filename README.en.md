@@ -1,22 +1,30 @@
 [中文](README.md) · **English**
 
-# Lucas’s toolbox
+# Lucas Skills
 
-Two things I keep doing when I write software: picking up work in a fresh session and looking for regressions before a commit. These skills cover one task each.
+Small tools I use to pick up unfinished work, automate repetitive tasks and keep my notes in order.
 
-| Task | Skill | Try asking |
-| --- | --- | --- |
-| Continue in another session | [project-handoff](skills/project-handoff/SKILL.md) | Leave a handoff that tells me which test still fails. |
-| Check a change | [change-review](skills/change-review/SKILL.md) | Which existing use case could break? Show me how to reproduce it. |
+### Development
 
-## Try both
+- [project-handoff](skills/project-handoff/SKILL.md) — Leave a handoff with the last verified result and the next step.
+- [change-review](skills/change-review/SKILL.md) — Find a concrete regression before committing.
 
-[One change, two tasks](examples/README.md) shows how a default value can turn a free item into a full-price purchase. The example runs with Python.
+### Automation
 
-## Use a skill
+- [dingtalk-python-node](skills/dingtalk-python-node/SKILL.md) — Map automation inputs and test Python node outputs.
+- [dingtalk-aitable-fields-excel](skills/dingtalk-aitable-fields-excel/SKILL.md) — Turn field and view metadata into an Excel workbook.
 
-Download this repository and copy the entire folder for the skill you want into your tool’s skills directory. For example, with Codex, copy `skills/project-handoff` to `~/.codex/skills/project-handoff`. Check for an existing folder before copying.
+### Learning
 
-Start a new session with `$project-handoff` or `$change-review` followed by your request. Each folder contains instructions and UI metadata. There is no setup script. You can also read the instructions as a standalone prompt.
+- [knowledge-indexer](skills/knowledge-indexer/SKILL.md) — Build a topic index with links to Markdown notes.
+- [note-reviewer](skills/note-reviewer/SKILL.md) — Find broken links, ambiguous titles and isolated notes.
 
-[MIT License](LICENSE)
+### Try one
+
+Copy one complete folder from `skills/` into your agent’s skills directory. For Codex, for example, use `~/.codex/skills/change-review/`. Check for an existing copy first. In a new session, ask:
+
+> $change-review Compare before and after in examples/price.py. Zero is a valid price.
+
+[Worked example](examples/README.md) · [More examples](docs/try.md) · [Maintenance](CONTRIBUTING.md) · [MIT](LICENSE)
+
+The catalog script needs Python 3.10+ and openpyxl. Use `python -m pip install -r requirements.txt` in a virtual environment. The included examples run offline. Some skill instructions are in Chinese.
