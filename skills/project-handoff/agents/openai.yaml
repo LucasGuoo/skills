@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Handoff"
+  short_description: "Resume work or prepare a concise, verifiable handoff"
+  default_prompt: "Use $project-handoff to summarize the current changes, verified results and next step."

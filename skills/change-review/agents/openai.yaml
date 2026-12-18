@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Review"
+  short_description: "Find concrete regressions in a proposed code change"
+  default_prompt: "Use $change-review to check my local changes for regressions and give a reproducible example."
