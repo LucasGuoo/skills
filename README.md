@@ -25,6 +25,6 @@
 
 > $change-review 比较 examples/price.py 里的 before 和 after。指定价为 0 代表免费，哪种写法会算错？
 
-[查看示例](examples/README.md) · [其他用法](docs/try.md) · [维护说明](CONTRIBUTING.md) · [MIT](LICENSE)
+[价格审查与交接](examples/README.md) · [六个技能的示例和预期结果](docs/try.md) · [维护说明](CONTRIBUTING.md) · [MIT](LICENSE)
 
-Excel 脚本用到 Python 3.10+ 和 openpyxl，可在虚拟环境中运行 `python -m pip install -r requirements.txt`。示例均可离线试用。
+用 Python 3.10+ 在虚拟环境中运行 `python -m pip install -r requirements.txt`，再用 `python -m unittest discover -s tests -v` 离线检查脚本、样例输入和技能入口。也可以查看 [GitHub Actions 运行记录](https://github.com/LucasGuoo/skills/actions/workflows/examples.yml)。

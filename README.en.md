@@ -25,6 +25,6 @@ Copy one complete folder from `skills/` into your agent’s skills directory. Fo
 
 > $change-review Compare before and after in examples/price.py. Zero is a valid price.
 
-[Worked example](examples/README.md) · [More examples](docs/try.md) · [Maintenance](CONTRIBUTING.md) · [MIT](LICENSE)
+[Price review and handoff](examples/README.md#english) · [Examples and expected results for all six skills](docs/try.md#english) · [Maintenance](CONTRIBUTING.md) · [MIT](LICENSE)
 
-The catalog script needs Python 3.10+ and openpyxl. Use `python -m pip install -r requirements.txt` in a virtual environment. The included examples run offline. Some skill instructions are in Chinese.
+In a Python 3.10+ virtual environment, run `python -m pip install -r requirements.txt`, then `python -m unittest discover -s tests -v` to check scripts, fixtures and skill entries offline. [View CI runs](https://github.com/LucasGuoo/skills/actions/workflows/examples.yml). Some skill instructions are in Chinese.
